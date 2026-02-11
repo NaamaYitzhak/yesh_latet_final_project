@@ -27,6 +27,13 @@ def hash_password(password: str):
 def is_valid_email(email: str) -> bool:
     return "@" in email and "." in email
 	# TODO: Fix this function so it only accepts valid emails.
+	# @@@.
+	# .@
+	# com.ori.gmail.com@
+	# @. 
+	# ori.gmail@com
+	# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ori
+	# 
 
 
 # ---------- GETTERS ----------
